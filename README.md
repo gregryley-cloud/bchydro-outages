@@ -1,4 +1,2 @@
-# Outage dashboard update
-Replace index.html, server.py and requirements.txt in the existing repository and add history.py. Render start command remains `python server.py`.
-
-History starts at deployment; no backfill. Live map refresh remains one minute. History samples every five minutes while the server runs. Free Render instances may sleep and lose local storage on restart/redeploy. For continuous seven-day retention use an always-on instance with persistent disk, set HISTORY_DB to its mounted path (e.g. /var/data/history.sqlite3). Missing samples are not interpolated. Regional grouping uses regionName or region from the feed; if neither is supplied it shows Unknown region. Confirm feed schema and aggregation against official totals before operational use. Municipality names are taken directly from feed. Historical slider changes chart only, not live map. Demo data is never recorded. No live feed or Render deployment test was possible in this environment.
+# Outage history archive
+Aggregated statistics from the public BC Hydro outage feed. This data branch is updated independently of the application. No customer identifiers, outage IDs or coordinates are stored; older daily files are removed from the active archive after 90 days, but remain in Git commit history.
