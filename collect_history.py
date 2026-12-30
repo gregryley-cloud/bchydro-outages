@@ -59,5 +59,11 @@ if __name__ == '__main__':
             if attempt:
                 raise
             time.sleep(5)
-    t, totals = append_snapshot(args.archive, json.loads(raw))
+    rows = json.loads(raw)
+    t, totals = append_snapshot(args.archive, rows)
+    try:
+        from research import record
+        record(args.archive, rows, t)
+    except Exception as exc:
+        print(f'RESEARCH COLLECTION FAILED: {exc}', flush=True)
     print(f'{date_key(t)}: recorded {totals[0]} customers out in {totals[1]} incidents')

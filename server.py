@@ -4,6 +4,7 @@ import json, time, threading, os
 from pathlib import Path
 from collect_history import fetch_feed
 from archive import view
+from research import read_range
 
 lock = threading.Lock()
 cache = None
@@ -21,14 +22,18 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         url = urlsplit(self.path)
         path = url.path
-        if path not in ('/api/outages','/api/history'):
-            if path not in ('/','/index.html'):
+        if path not in ('/api/outages','/api/history','/api/research'):
+            if path not in ('/','/index.html','/research.html','/research-data.json'):
                 self.send_error(404)
                 return
             return super().do_GET()
         try:
             if path == '/api/outages':
                 payload = fetch_live()
+            elif path == '/api/research':
+                q = parse_qs(url.query)
+                result = read_range(int(q.get('days',['7'])[0]), q.get('end',[None])[0])
+                payload = json.dumps(result,separators=(',',':')).encode()
             else:
                 q = parse_qs(url.query)
                 arg = lambda k,d: q.get(k,[d])[0]
