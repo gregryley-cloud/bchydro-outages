@@ -1,0 +1,29 @@
+region,season,eligible_days,days_peak_1000_plus,pct_days_peak_1000_plus,days_100_or_more_customers_in_24h_plus_outages
+Central Interior,Winter,530,43,8.1,3
+Central Interior,Spring,488,37,7.6,4
+Central Interior,Summer,470,40,8.5,14
+Central Interior,Fall,494,53,10.7,8
+Lower Mainland,Winter,530,342,64.5,41
+Lower Mainland,Spring,488,259,53.1,18
+Lower Mainland,Summer,470,286,60.9,15
+Lower Mainland,Fall,494,308,62.3,26
+North VI,Winter,530,170,32.1,36
+North VI,Spring,488,108,22.1,8
+North VI,Summer,470,111,23.6,17
+North VI,Fall,494,155,31.4,18
+Northern,Winter,530,103,19.4,25
+Northern,Spring,488,71,14.5,31
+Northern,Summer,470,115,24.5,12
+Northern,Fall,494,111,22.5,24
+Okanagan/Kootenay,Winter,530,88,16.6,10
+Okanagan/Kootenay,Spring,488,77,15.8,4
+Okanagan/Kootenay,Summer,470,144,30.6,62
+Okanagan/Kootenay,Fall,494,65,13.2,27
+South VI,Winter,530,180,34.0,18
+South VI,Spring,488,102,20.9,6
+South VI,Summer,470,100,21.3,3
+South VI,Fall,494,140,28.3,12
+Thompson/Shuswap,Winter,530,64,12.1,25
+Thompson/Shuswap,Spring,488,83,17.0,2
+Thompson/Shuswap,Summer,470,149,31.7,73
+Thompson/Shuswap,Fall,494,88,17.8,32
