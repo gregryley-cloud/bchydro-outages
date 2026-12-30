@@ -1,0 +1,208 @@
+region,station_id,training_outage_ids_within_30km
+Central Interior,1086558,27
+Central Interior,1090660,26
+Central Interior,1093474,98
+Central Interior,1095018,136
+Central Interior,1096439,214
+Central Interior,1096453,384
+Central Interior,1096454,950
+Central Interior,1096468,333
+Central Interior,1096629,336
+Central Interior,1096631,345
+Central Interior,1097646,241
+Central Interior,1098941,493
+Central Interior,1165793,102
+Central Interior,1184791,22
+Central Interior,1184793,116
+Lower Mainland,1021330,27
+Lower Mainland,1027403,21
+Lower Mainland,104091B,313
+Lower Mainland,1043152,536
+Lower Mainland,1043304,234
+Lower Mainland,1045100,192
+Lower Mainland,10459NN,130
+Lower Mainland,1046115,464
+Lower Mainland,1046332,117
+Lower Mainland,1046391,264
+Lower Mainland,1046392,121
+Lower Mainland,1046396,38
+Lower Mainland,1047172,417
+Lower Mainland,10476F0,330
+Lower Mainland,1048898,75
+Lower Mainland,1086081,122
+Lower Mainland,1086082,126
+Lower Mainland,1100031,1921
+Lower Mainland,1100119,257
+Lower Mainland,1100120,427
+Lower Mainland,1100875,40
+Lower Mainland,1100909,288
+Lower Mainland,1101158,1089
+Lower Mainland,1101571,1347
+Lower Mainland,1101708,1155
+Lower Mainland,1102221,208
+Lower Mainland,1102415,1324
+Lower Mainland,1102425,310
+Lower Mainland,1102912,1443
+Lower Mainland,1103332,767
+Lower Mainland,1104570,1245
+Lower Mainland,1105192,1195
+Lower Mainland,1105658,250
+Lower Mainland,1105669,709
+Lower Mainland,1106178,606
+Lower Mainland,110617P,1579
+Lower Mainland,1106200,263
+Lower Mainland,1106764,1031
+Lower Mainland,1106CL2,1425
+Lower Mainland,1106PF7,485
+Lower Mainland,1107785,891
+Lower Mainland,1108380,306
+Lower Mainland,1108395,500
+Lower Mainland,1108446,580
+Lower Mainland,1108824,261
+Lower Mainland,1108906,49
+Lower Mainland,1108910,994
+Lower Mainland,110Q44V,1350
+Lower Mainland,1113542,78
+Lower Mainland,1113543,332
+Lower Mainland,1113581,79
+Lower Mainland,1114738,32
+North VI,1011500,222
+North VI,10130MN,43
+North VI,1020590,291
+North VI,1021261,334
+North VI,1021330,456
+North VI,1021480,52
+North VI,1021830,552
+North VI,1021989,934
+North VI,1022689,150
+North VI,1022795,101
+North VI,1023462,684
+North VI,1024638,327
+North VI,1025365,860
+North VI,10253G0,836
+North VI,1026271,289
+North VI,1026273,269
+North VI,1026562,654
+North VI,1026565,465
+North VI,1026639,441
+North VI,1027403,21
+North VI,102BFHH,118
+North VI,1030230,44
+North VI,1031316,71
+North VI,1034600,125
+North VI,1035612,47
+North VI,1036570,190
+North VI,1036572,42
+North VI,1036B06,602
+North VI,1037899,23
+North VI,1038332,154
+North VI,1039035,47
+Northern,1054929,140
+Northern,1057051,97
+Northern,1057052,129
+Northern,1060815,42
+Northern,1060844,149
+Northern,1060848,99
+Northern,1062544,30
+Northern,1063303,45
+Northern,1063496,85
+Northern,1064320,56
+Northern,1064321,35
+Northern,1066482,25
+Northern,1066488,344
+Northern,1067748,58
+Northern,1068131,334
+Northern,1068134,150
+Northern,106D289,28
+Northern,1073615,255
+Northern,1077499,372
+Northern,1077501,305
+Northern,1078209,41
+Northern,107G879,98
+Northern,1085836,143
+Northern,1091174,267
+Northern,1092975,154
+Northern,1092977,72
+Northern,1098D90,534
+Northern,1181508,258
+Northern,1181513,166
+Northern,1182289,895
+Northern,1183001,238
+Northern,1183002,865
+Northern,1192946,278
+Northern,119BLM0,26
+Northern,1200560,59
+Okanagan/Kootenay,1123996,127
+Okanagan/Kootenay,1125700,216
+Okanagan/Kootenay,1126070,452
+Okanagan/Kootenay,1128582,883
+Okanagan/Kootenay,1128584,462
+Okanagan/Kootenay,1128958,140
+Okanagan/Kootenay,112G8L1,27
+Okanagan/Kootenay,1142574,129
+Okanagan/Kootenay,1144635,77
+Okanagan/Kootenay,1145297,199
+Okanagan/Kootenay,1145460,94
+Okanagan/Kootenay,1152105,386
+Okanagan/Kootenay,1152106,108
+Okanagan/Kootenay,1152850,196
+Okanagan/Kootenay,1153034,32
+Okanagan/Kootenay,1154203,145
+Okanagan/Kootenay,1154410,367
+Okanagan/Kootenay,1157631,32
+Okanagan/Kootenay,1157635,90
+Okanagan/Kootenay,1158692,123
+Okanagan/Kootenay,1167337,368
+Okanagan/Kootenay,1173214,252
+Okanagan/Kootenay,1173220,186
+Okanagan/Kootenay,11790J1,27
+South VI,1011500,44
+South VI,1012055,275
+South VI,1012710,827
+South VI,10130MN,115
+South VI,1014820,297
+South VI,1015105,860
+South VI,1015628,713
+South VI,1015630,386
+South VI,1015638,946
+South VI,1016335,105
+South VI,1016940,53
+South VI,1016943,29
+South VI,1016995,1094
+South VI,1016RM0,707
+South VI,1017098,28
+South VI,1017099,145
+South VI,1017101,56
+South VI,1017230,1195
+South VI,1017254,335
+South VI,1018598,676
+South VI,1018611,361
+South VI,1018621,492
+South VI,1018633,580
+Thompson/Shuswap,1097646,21
+Thompson/Shuswap,1114619,149
+Thompson/Shuswap,1114738,22
+Thompson/Shuswap,1114746,116
+Thompson/Shuswap,1125073,240
+Thompson/Shuswap,1125079,179
+Thompson/Shuswap,1128584,52
+Thompson/Shuswap,1160515,236
+Thompson/Shuswap,1160899,20
+Thompson/Shuswap,1160902,22
+Thompson/Shuswap,1161650,233
+Thompson/Shuswap,1161662,24
+Thompson/Shuswap,1161663,116
+Thompson/Shuswap,1163781,100
+Thompson/Shuswap,1163842,659
+Thompson/Shuswap,1165793,647
+Thompson/Shuswap,1166658,84
+Thompson/Shuswap,1167337,237
+Thompson/Shuswap,1168204,31
+Thompson/Shuswap,1168520,75
+Thompson/Shuswap,116C8P0,513
+Thompson/Shuswap,116FRMN,1106
+Thompson/Shuswap,116Q20D,234
+Thompson/Shuswap,116QK0M,177
+Thompson/Shuswap,1176745,233
+Thompson/Shuswap,1176755,54
+Thompson/Shuswap,117CA90,80
