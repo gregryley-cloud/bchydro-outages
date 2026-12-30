@@ -1,0 +1,71 @@
+{
+  "source": "https://github.com/outages/bchydro-outages",
+  "head": "7bc0d7227b8653b7fc8718e14cccd317c740b652",
+  "snapshot_commits": 123204,
+  "valid_snapshots": 123193,
+  "bad_snapshot_count": 11,
+  "bad_snapshots": [
+    [
+      "c24afc5099367d71f54ac65c574c1f001e724254",
+      1612466723,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "83e892c46d8bec120a32bbc2c6b13b3a48b359d1",
+      1627012371,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "f1e287be481b8f8caa0b6714cd3bcfae9d35da03",
+      1632224068,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "88a24af380e4dac6c40c32afaf92399a8d31ee4c",
+      1645568847,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "fc93bbc843971f9d1b575e40b2622b5ea80c8dc1",
+      1654012547,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "fe49a6bb87fa1b2882fc1d2f95c4792981d9e62c",
+      1654955356,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "bb3d303989cb0ca64b4cb4c497fbc35c57ee38a0",
+      1667892989,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "df3b0fb7e66377b538606923d862a7afa32a1622",
+      1673539463,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "91ad0753d2b90b9f03eebc133c294837e9dcd76b",
+      1688298561,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "8c8c3ac038d2b4b1f261b3bd55e22f2af3fe4154",
+      1711845970,
+      "Expecting value: line 1 column 1 (char 0)"
+    ],
+    [
+      "9a2f332c7bd605453949b452ef0f024b9ef3f0af",
+      1792651858,
+      "Expecting value: line 1 column 1 (char 0)"
+    ]
+  ],
+  "dates": 2260,
+  "first_day": "2020-10-22",
+  "last_day": "2026-12-29",
+  "observed_ids": 136065,
+  "daily_rows": 92694,
+  "day_timezone": "fixed PST UTC-08:00",
+  "method": "Observed active public outage-map records, excludes explicit planned and restored, retains unknown causes. Peaks are sampled, not cumulative; IDs may change; absence of group on covered day = no observed active outages, not proof of uninterrupted service."
+}

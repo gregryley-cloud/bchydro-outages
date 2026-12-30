@@ -1,0 +1,16 @@
+{
+  "source": "https://api.weather.gc.ca/collections/climate-daily",
+  "candidate_stations": 272,
+  "downloaded_stations": 272,
+  "stations_with_measurements": 271,
+  "weather_rows": 607303,
+  "measured_station_days": 484907,
+  "event_links_same_day_within_75km": 105274,
+  "event_links_both_days_within_75km": 102855,
+  "event_links_same_day_gust_within_75km": 31449,
+  "event_onset_fallback": 1,
+  "event_onset_outside_outage_coverage": 0,
+  "event_links_total": 136065,
+  "distance_median_km": 6.7,
+  "distance_over_75km": 1664
+}
